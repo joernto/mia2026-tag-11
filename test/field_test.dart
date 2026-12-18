@@ -1,7 +1,7 @@
 import 'package:test/test.dart';
-import 'package:mia/block.dart';
-import 'package:mia/direction.dart';
-import 'package:mia/field.dart';
+import 'package:tag11/block.dart';
+import 'package:tag11/direction.dart';
+import 'package:tag11/field.dart';
 
 void main() {
   group('Field', () {
